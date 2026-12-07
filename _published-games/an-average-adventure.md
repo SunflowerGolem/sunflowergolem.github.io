@@ -29,3 +29,5 @@ The last remaining shred of the material plane is teetering on the brink of war.
 As if that weren't enough, a demon cult has opened the gates to another plane. The undead are unleashed on both humans and demons, and the conflict burns with an all-devouring fire. Cities are besieged, outposts along the frontier are decimated, and the nomadic orcs of the desert are banding together in a show of force.
 
 But the greatest horror of all is yet to come: chthonic horror creatures are emerging from long-abandoned tunnels beneath the earth and a colossal eye has appeared in the sky, casting an ominous shadow over the already-devastated land.
+
+**Related writing sample:** [Spectral Melody](/writing-portfolio/dwarf-bard-backstory/), a D&D character backstory written as a hook for any campaign.

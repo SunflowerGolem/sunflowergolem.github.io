@@ -41,4 +41,6 @@ As Game Writer and Narrative Designer, I built the story side of the game from t
 - Wrote item descriptions that add flavor and lore to ships, weapons and equipment.
 - Kept the story consistent across all three campaigns, so players who try different factions see the same world from new angles.
 
+**Related writing samples:** [Zombie Zest](/writing-portfolio/zombie-zest/) (distinct character voices in barks) and [lore and flavor text](/writing-portfolio/lore-and-flavor-text/) (item descriptions).
+
 _Images are taken from the game's public Steam page. All copyrights belong to their respective owners._

@@ -4,7 +4,7 @@ title: "Game Barks Sample: Zombie Zest"
 excerpt: "Barks for characters in a zombie horror survival comedy game"
 description: "Game barks sample by Taisiia Smirnova: combat and mission barks for three distinct characters in a co-op zombie survival comedy. Examples and full PDF."
 date: 2024-02-04
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-06
 header:
   overlay_image: /assets/images/portfolio/zombie-zest.jpg
   teaser: /assets/images/portfolio/zombie-zest.jpg
@@ -37,3 +37,16 @@ The three characters and some of their generic barks.
 </div>
 
 [Read the full barks sample (PDF)](https://drive.google.com/file/d/1HDQ6Z9xsPKP3GgHTSqCsSLeZUPoOwjAQ/view?usp=sharing){:target="_blank"}
+
+## What this sample shows {#what-it-shows}
+
+- **Distinct voices.** Three characters react to the same situation in three different ways, so players can tell who is speaking without looking.
+- **Barks organized by trigger.** Lines are grouped by game event (spotting enemies, reviving a teammate, finding items), the way a bark system uses them.
+- **Short lines for combat.** Every bark is quick enough to hear in the middle of a fight.
+- **Comedy in a horror setting.** The humor comes from each character's personality and history.
+
+## Related work {#related}
+
+- [Space Aces](/games-and-projects/space-aces/): a space MMO where I wrote the mission dialogue for three campaigns and gave each faction and character a distinct voice.
+- [Ablight](/games-and-projects/ablight/): a real-time strategy game where I wrote all the dialogue for two campaigns.
+- [Comedy Scene Script Sample: Something Big, Something Blue](/writing-portfolio/fun-story-video-scene/): six distinct voices in a light comedy scene.

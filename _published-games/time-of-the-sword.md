@@ -53,4 +53,6 @@ For this project I:
 - Collaborated with the game design and art team to ensure that all narrative elements are seamlessly integrated, creating a nuanced and detailed game world to give players a more fulfilling and satisfying gameplay experience.
 - Crafted scripts for game trailers to set the tone, build anticipation, showcase game features, and provide backstory and context.
 
+**Related writing samples:** [Shadowed Trails](/writing-portfolio/action-video-game-cinematic-script-sample/) and [Dam Scene](/writing-portfolio/dam-scene-cinematic-script-sample/) (cinematic scripts), and [lore and flavor text](/writing-portfolio/lore-and-flavor-text/).
+
 _Images are from the game's public promotional materials. All copyrights belong to their respective owners._

@@ -4,7 +4,7 @@ title: "Romance Game Scene Sample: The Lust for Loot"
 excerpt: "A hot romance game scene with short diamond-shape choices, written for animation economy and concise text"
 description: "Romance game scene sample by Taisiia Smirnova: a choice-based fantasy story with short diamond-shape choices and concise text. Excerpt and full PDF."
 date: 2023-03-05
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-06
 header:
   overlay_image: /assets/images/portfolio/the-lust-for-loot.jpg
   teaser: /assets/images/portfolio/the-lust-for-loot.jpg
@@ -43,3 +43,16 @@ A man with long red hair and arms and neck covered in golden patterns chuckles. 
 </div>
 
 [Read the full interactive scene (PDF)](https://drive.google.com/file/d/19E9H504PGBhGSw5_eCG6ueVunHRu-ood/view?usp=sharing){:target="_blank"}
+
+## What this sample shows {#what-it-shows}
+
+- **Diamond-shape choices.** The player's answers branch for a line or two and then come back together, so every choice feels personal while the scene stays cheap to animate and produce.
+- **Laconic text.** Short action lines and dialogue that keep the scene moving and leave room for animation to carry the mood.
+- **A fast setup.** A heroine, a mysterious stranger and a temptation are all in place within a few beats.
+- **Romance driven by the player.** Tension and attraction build through the choices the player makes, not through narration.
+
+## Related work {#related}
+
+- [Sunset Secrets](/games-and-projects/sunset-secrets/): a mobile detective game where I wrote romantic and humorous scenes in the same diamond-shaped format.
+- [Design Masters](/games-and-projects/design-masters/): a slice of life, comedy and romance mobile game with 5M+ downloads.
+- [Branching Dialogue Sample: Hearts in Conflict](/writing-portfolio/branching-dialogue-sample/): another diamond-shaped, choice-driven conversation.

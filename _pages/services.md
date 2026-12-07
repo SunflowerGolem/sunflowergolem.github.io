@@ -42,8 +42,8 @@ If you're making an indie game, a visual novel or a tabletop campaign and need a
 Typical orders:
 
 - Quests and side missions, including branching ones.
-- Characters: backstories, motivations and distinct voices.
-- Lore and worldbuilding: factions, history, myths, item text.
+- Characters: [backstories](/writing-portfolio/dwarf-bard-backstory/), motivations and distinct voices.
+- Lore and worldbuilding: factions, history, myths, [item text](/writing-portfolio/lore-and-flavor-text/).
 - Branching dialogue scenes and barks.
 - Story outlines and plot structure.
 
@@ -80,8 +80,8 @@ What I bring:
 
 - **Story and world:** pitches, outlines, story bibles, plot structure, character arcs, worldbuilding and lore.
 - **Quests and missions:** main and side quests, branching mission sequences, and encounters written around the gameplay.
-- **Dialogue:** branching and diamond-shape dialogue, distinct character voices, quest banter and barks.
-- **Cinematics and trailers:** screenplay-format scripts for in-game cinematics, intros and marketing trailers.
+- **Dialogue:** branching and [diamond-shape dialogue](/writing-portfolio/romance-game-story-scene/), distinct character voices, quest banter and [barks](/writing-portfolio/zombie-zest/).
+- **Cinematics and trailers:** screenplay-format scripts for [in-game cinematics](/writing-portfolio/dam-scene-cinematic-script-sample/), [intros](/writing-portfolio/action-video-game-cinematic-script-sample/) and marketing trailers.
 - **In-game text:** item descriptions, flavor text, quest text and character bios.
 - **Narrative systems:** story that ties into the mechanics, such as boss fights, abilities, puzzles and progression.
 - **Implementation:** setting up narrative content in the engine (Unity, Unreal, articy:draft, Twine), preparing text for localization, and writing documentation for the team.

@@ -4,7 +4,7 @@ title: "Game Cinematic Script Sample: Shadowed Trails"
 excerpt: "A script sample for an intro cinematic in an action or shooter game that shows the work with screenplay format, dialogue composition, and character portrayal"
 description: "Game cinematic script sample by Taisiia Smirnova: an intro cinematic for an action or shooter game in screenplay format, with an excerpt and the full PDF."
 date: 2023-07-04
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-06
 header:
   overlay_image: /assets/images/portfolio/action-video-game-cinematic-script.jpg
   teaser: /assets/images/portfolio/action-video-game-cinematic-script.jpg
@@ -54,3 +54,16 @@ Nia abruptly pulls her hand away and rises from the ground.
 </div>
 
 [Read the full cinematic script (PDF)](https://drive.google.com/file/d/1e_JIoyUQGmYsPSc1nAhbRxzw_Mu8aHFc/view?usp=drive_link){:target="_blank"}
+
+## What this sample shows {#what-it-shows}
+
+- **Screenplay format.** Scene headings, character introductions and dialogue laid out the way cinematics and voice teams expect.
+- **Introducing a team quickly.** Each operative is defined by how they react to the snake, before they say much at all.
+- **Conflict inside the team.** Two different plans for the mission set up tension the player will carry into gameplay.
+- **An intro that sets the stakes.** The scene shows the target, the danger and the mission before the player takes control.
+
+## Related work {#related}
+
+- [Time of the Sword](/games-and-projects/time-of-the-sword/): an action adventure where I wrote the scripts for all in-game cinematics and trailers.
+- [Action Cinematic Script Sample: Dam Scene](/writing-portfolio/dam-scene-cinematic-script-sample/): a fast action sequence with camera directions.
+- [Game Story Outline Sample: Gears of Shadow](/writing-portfolio/steampunk-adventure-plot-structure/): a full story outline using the three-act structure and the hero's journey.

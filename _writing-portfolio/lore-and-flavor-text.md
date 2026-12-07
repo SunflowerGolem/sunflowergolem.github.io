@@ -4,7 +4,7 @@ title: "Game Lore and Flavor Text Samples"
 excerpt: "Short and punchy lines for item descriptions and flavor text"
 description: "Lore and flavor text samples by Taisiia Smirnova: funny fantasy item descriptions, each under 250 characters. Examples on the page and the full PDF."
 date: 2023-03-05
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-06
 header:
   overlay_image: /assets/images/portfolio/lore-and-flavor-text.jpg
   teaser: /assets/images/portfolio/lore-and-flavor-text.jpg
@@ -40,3 +40,16 @@ The classic puzzle for the first grade magic art students: “What levitates in 
 </div>
 
 [Read all the lore and flavor text samples (PDF)](https://drive.google.com/file/d/1L1_qM04kM6Mt0LvGxq4M1dlUx9ltvlEZ/view?usp=sharing){:target="_blank"}
+
+## What this sample shows {#what-it-shows}
+
+- **Two texts per item.** A lore line that says what the item is and a flavor line that makes it memorable.
+- **Writing to a character limit.** Every text fits in 250 characters, the kind of limit item tooltips and cards usually have.
+- **Humor that fits the world.** The jokes come from the fantasy setting itself, so they add to the world instead of breaking it.
+- **Text that works for marketing too.** Short, memorable lines can be reused in store pages and social posts.
+
+## Related work {#related}
+
+- [Space Aces](/games-and-projects/space-aces/): a space MMO where I wrote item descriptions that add flavor and lore to ships, weapons and equipment.
+- [Time of the Sword](/games-and-projects/time-of-the-sword/): an action adventure with lore I created from Slavic folklore.
+- [Worldbuilding Myth Sample: Guiding Star](/writing-portfolio/just-so-story/): a myth-style origin tale for a fantasy world.

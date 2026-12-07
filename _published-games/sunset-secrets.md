@@ -47,3 +47,5 @@ For this project I:
 - Formulated concise dialogue with fewer than 140 characters per line and no more than 7 lines, providing essential information without interrupting the gameplay flow.
 - Delivered dialogue with various UX solutions enhancing players’ immersion, providing more dynamic and interactive gameplay and inclusive, accessible experience.
 - Crafted the game's trailer script with the dual purpose of highlighting the game's features and producing excitement in the audience while providing backstory and context to set the tone and build anticipation.
+
+**Related writing samples:** [The Lust for Loot](/writing-portfolio/romance-game-story-scene/) (a romance scene with diamond-shape choices) and [Hearts in Conflict](/writing-portfolio/branching-dialogue-sample/) (branching dialogue).

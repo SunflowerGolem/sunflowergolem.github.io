@@ -4,7 +4,7 @@ title: "Action Cinematic Script Sample: Dam Scene"
 excerpt: "High-stakes action sequence, dynamic camera angles and intense visual descriptions balancing rapid pacing with vivid imagery"
 description: "Action cinematic script sample by Taisiia Smirnova: a hero slides down a collapsing dam, written with camera directions and fast pacing. Excerpt and full PDF."
 date: 2024-07-29
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-06
 tagline: "This cinematic script presents an action sequence. It demonstrates a strong command of pacing and visual storytelling, culminating in a cliffhanger"
 header:
   overlay_image: /assets/images/portfolio/the_dam.jpg
@@ -31,3 +31,16 @@ Wide shot of the dam. John dodges and maneuvers through the debris. Chaos reigns
 </div>
 
 [Read the full cinematic script (PDF)](https://drive.google.com/file/d/1A1dAD04Okz4nI-DMXHV-vzu6gzOhMgc4/view?usp=sharing){:target="_blank"}
+
+## What this sample shows {#what-it-shows}
+
+- **Screenplay format for games.** Scene headings, action lines and camera directions (over-the-shoulder, a shot from above, a wide shot) that a cinematics team can work from.
+- **Pacing an action sequence.** The slide speeds up, turns into a free fall and gets more dangerous with every paragraph.
+- **Visual storytelling.** Sparks, debris, water jets and tentacles are described so the scene can be staged and animated without extra notes.
+- **A cliffhanger.** The scene ends on an open question that pulls the player into what comes next.
+
+## Related work {#related}
+
+- [Time of the Sword](/games-and-projects/time-of-the-sword/): an action adventure where I wrote the scripts for all in-game cinematics and trailers.
+- [Game Cinematic Script Sample: Shadowed Trails](/writing-portfolio/action-video-game-cinematic-script-sample/): an intro cinematic for an action or shooter game, focused on character and dialogue.
+- [Sunset Secrets](/games-and-projects/sunset-secrets/): a mobile game where I wrote the trailer script.
